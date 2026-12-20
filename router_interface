@@ -1,6 +1,12 @@
 Console
 Aux
 Ethernet/Fasterethernet/GigabyteEthernet
-Serial/Smart Serial
+Serial/Smart Serial -> wic 2t, wic 2fe, wic 1sfp [modular router]
 SFP
 USB
+
+
+
+
+
+
